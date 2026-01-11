@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridging Markets: Changchun</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.8;
+            color: #2c2c2c;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px 70px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #c41e3a;
+            padding-bottom: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .title {
+            font-size: 46px;
+            font-weight: bold;
+            color: #c41e3a;
+            margin: 20px 0 15px 0;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            line-height: 1.2;
+        }
+        
+        .subtitle {
+            font-size: 19px;
+            color: #555;
+            font-style: italic;
+            margin: 20px 0;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .byline {
+            font-size: 13px;
+            color: #999;
+            margin-top: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: auto;
+            margin: 0 0 40px 0;
+            border-radius: 2px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .embedded-image {
+            width: 45%;
+            height: auto;
+            margin: 10px 20px 15px 0;
+            border-radius: 2px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            float: left;
+        }
+        
+        .embedded-image.right {
+            float: right;
+            margin: 10px 0 15px 20px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .container {
+                max-width: 100%;
+                padding: 40px;
+                box-shadow: none;
+            }
+            
+            .embedded-image {
+                width: 45% !important;
+                max-width: 45% !important;
+                float: left !important;
+                margin: 10px 20px 15px 0 !important;
+                page-break-inside: avoid;
+            }
+            
+            .embedded-image.right {
+                width: 45% !important;
+                max-width: 45% !important;
+                float: right !important;
+                margin: 10px 0 15px 20px !important;
+                page-break-inside: avoid;
+            }
+            
+            .hero-image {
+                width: 100% !important;
+                max-width: 100% !important;
+                page-break-inside: avoid;
+            }
+            
+            .profile-image {
+                width: 280px !important;
+                max-width: 280px !important;
+                page-break-inside: avoid;
+            }
+            
+            .profile-content {
+                display: flex !important;
+                gap: 35px !important;
+                align-items: flex-start !important;
+            }
+            
+            .profile-text {
+                flex: 1 !important;
+            }
+            
+            .profile-section {
+                page-break-inside: avoid;
+            }
+            
+            h2 {
+                page-break-after: avoid;
+            }
+            
+            p {
+                orphans: 3;
+                widows: 3;
+            }
+        }
+        
+        .caption {
+            font-size: 12px;
+            font-style: italic;
+            color: #777;
+            text-align: center;
+            margin: -30px 0 40px 0;
+            padding: 0 40px;
+            line-height: 1.4;
+        }
+        
+        h2 {
+            color: #c41e3a;
+            font-size: 28px;
+            margin: 45px 0 20px 0;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            clear: both;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        p {
+            font-size: 16px;
+            margin: 0 0 18px 0;
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 68px;
+            line-height: 58px;
+            padding: 6px 10px 0 0;
+            color: #c41e3a;
+            font-weight: bold;
+        }
+        
+        .profile-section {
+            background: linear-gradient(135deg, #fafafa 0%, #ffffff 100%);
+            padding: 45px;
+            margin: 50px -20px;
+            border-left: 6px solid #c41e3a;
+            border-radius: 2px;
+            clear: both;
+        }
+        
+        .profile-section h2 {
+            margin-top: 0;
+            border: none;
+            padding: 0;
+            font-size: 32px;
+        }
+        
+        .profile-content {
+            display: flex;
+            gap: 35px;
+            align-items: flex-start;
+        }
+        
+        .profile-image {
+            flex-shrink: 0;
+            width: 280px;
+            height: auto;
+            border-radius: 2px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .profile-text {
+            flex: 1;
+        }
+        
+        .profile-text p {
+            margin-bottom: 16px;
+        }
+        
+        .clearfix {
+            clear: both;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+            }
+            
+            .title {
+                font-size: 32px;
+                letter-spacing: 2px;
+            }
+            
+            .subtitle {
+                font-size: 16px;
+            }
+            
+            .embedded-image,
+            .embedded-image.right {
+                width: 100%;
+                float: none;
+                margin: 20px 0;
+            }
+            
+            .profile-content {
+                flex-direction: column;
+            }
+            
+            .profile-image {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">BRIDGING MARKETS</div>
+            <div class="subtitle">The Manufacturing Powerhouse of Changchun<br>
+            Connecting Mexican Enterprise with Northeast China's Industrial Engine</div>
+            <div class="byline">By Dr. Al Chu</div>
+        </div>
+
+        <img src="https://i.imgur.com/fCA2xVn.jpg" alt="Changchun at night" class="hero-image">
+        <div class="caption">Changchun's illuminated cityscape reflects a modern metropolis built on industrial heritage</div>
+
+        <h2>A Strategic Sourcing Destination</h2>
+        
+        <p class="drop-cap">In global manufacturing, success hinges on choosing the right production partner. Changchun, capital of Jilin Province, has quietly emerged as one of China's most capable industrial centers—a city where mature infrastructure meets innovation, and where 9 million residents support a diversified manufacturing base spanning automotive, rail transit, and advanced materials.</p>
+
+        <img src="https://i.imgur.com/Ntv4E3j.jpg" alt="Automotive assembly" class="embedded-image right">
+
+        <p>For executives across Mexico and Latin America optimizing supply chains, Changchun represents an overlooked opportunity. Unlike coastal manufacturing hubs where costs have risen sharply, this inland city offers competitive pricing, responsive production, and eagerness for international partnerships.</p>
+
+        <h2>Automotive and Transit Excellence</h2>
+        
+        <p>Since the 1950s, Changchun has anchored China's automotive sector. Today, facilities pivot aggressively toward New Energy Vehicles, with exports to Mexico showing remarkable growth. Tier 1 and Tier 2 suppliers throughout the region create opportunities for international buyers seeking precision components or complete assemblies.</p>
+        
+        <img src="https://i.imgur.com/ttMMAuu.jpg" alt="Changchun metro" class="embedded-image">
+        
+        <p>The city's expertise in rail vehicle manufacturing—producing high-speed trains for Europe and metro systems for Latin American cities—elevates engineering standards across all industries.</p>
+
+        <div class="clearfix"></div>
+
+        <h2>Beyond Heavy Industry</h2>
+
+        <img src="https://i.imgur.com/NrhXxtb.jpg" alt="Advanced manufacturing facility" class="embedded-image right">
+        
+        <p>Changchun's vision extends beyond heavy machinery. Leveraging research institutes, the city has become a critical center for laser technology and optical coatings, supplying components for medical and scientific instrumentation globally. The region's "Pharmaceutical Valley" shows exponential growth in vaccine development and genetic engineering, diversifying the economy and attracting scientific talent.</p>
+
+        <div class="clearfix"></div>
+
+        <div class="profile-section">
+            <h2>The Bridge: Dr. Al Chu</h2>
+            
+            <div class="profile-content">
+                <img src="https://i.imgur.com/onZ99vf.jpg" alt="Dr. Al Chu" class="profile-image">
+                
+                <div class="profile-text">
+                    <p>International trade demands trusted relationships and cultural fluency. Dr. Al Chu (嘉禧朱) has built his career on this foundation, spearheading diplomatic and business initiatives connecting Jilin Province with Baja California.</p>
+
+                    <p>His leadership portfolio speaks volumes: Commissary of the Chinese Community in Tijuana through CANACO, representative of the Changchun Consulate in Tijuana, President of the Northeast Business Association, and consul for shipping in Tecate.</p>
+
+                    <p>As official Representative of Jilin Province in Baja California, Dr. Chu bridges two business cultures—arranging factory tours, facilitating negotiations, and ensuring cultural understanding. In relationship-driven business, having a guide who understands both markets is essential.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>The Path Forward</h2>
+        
+        <img src="https://i.imgur.com/aGQ8fSk.jpg" alt="Changchun waterfront" class="embedded-image">
+        
+        <p>For businesses evaluating China sourcing strategy, Changchun offers a compelling alternative to overcrowded coastal zones. The combination of specialized automotive and transit expertise, emerging high-tech strength, competitive costs, and improving logistics creates opportunities for companies ready to diversify supplier bases.</p>
+
+        <p>The infrastructure is proven. The expertise is deep. The logistics are operational. The question is whether your business will seize the opportunity. The path from Tijuana to Changchun is well-established and waiting.</p>
+    </div>
+</body>
+</html>
